@@ -1,0 +1,10 @@
+user_management/
+├── __init__.py
+├── admin.py
+├── apps.py
+├── backends.py
+├── decorators.py
+├── middleware.py
+├── models.py
+├── urls.py
+└── views.py
